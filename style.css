@@ -1,0 +1,245 @@
+
+/* SHEGUARD - Women Safety System */
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #111827;
+    color: #F9FAFB;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #1E1B4B, #312E81);
+    color: white;
+    text-align: center;
+    padding: 32px 15px;
+    border-bottom: 2px solid #8B5CF6;
+}
+
+.header h1 {
+    font-size: 34px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #C4B5FD;
+    font-size: 16px;
+}
+
+/* Main Container */
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+/* Welcome Section */
+.welcome {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.welcome h2 {
+    color: #C4B5FD;
+    margin-bottom: 12px;
+    font-size: 27px;
+}
+
+.welcome p {
+    color: #D1D5DB;
+    margin: 9px 0;
+    font-size: 16px;
+}
+
+/* Cards */
+.card {
+    background: #1F2937;
+    padding: 27px;
+    margin-bottom: 23px;
+    border-radius: 18px;
+    border: 1px solid #374151;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.card h2 {
+    color: #C4B5FD;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #D1D5DB;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+/* SOS Card */
+.sos-card {
+    border: 1px solid #EF4444;
+}
+
+/* SOS Button */
+.sos-button {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    background: #DC2626;
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    border: 7px solid #FCA5A5;
+    margin: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(239, 68, 68, 0.4);
+    transition: 0.3s;
+}
+
+.sos-button:hover {
+    background: #B91C1C;
+    transform: scale(1.05);
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 9px 0;
+    border: 1px solid #4B5563;
+    border-radius: 10px;
+    background: #111827;
+    color: white;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #9CA3AF;
+}
+
+input:focus {
+    outline: 2px solid #8B5CF6;
+    border-color: #8B5CF6;
+}
+
+/* General Buttons */
+button {
+    background: #7C3AED;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6D28D9;
+}
+
+/* Contact List */
+#contactList {
+    list-style: none;
+    margin-top: 18px;
+}
+
+#contactList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #374151;
+    color: white;
+    padding: 13px;
+    margin: 9px 0;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* Delete Button */
+.delete-button {
+    background: #DC2626;
+    padding: 9px 13px;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.delete-button:hover {
+    background: #B91C1C;
+}
+
+/* Location Link */
+#locationResult a {
+    color: #C4B5FD;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Emergency Call */
+.call-button {
+    display: inline-block;
+    background: #16A34A;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 9px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.call-button:hover {
+    background: #15803D;
+}
+
+/* Footer */
+footer {
+    background: #1E1B4B;
+    color: #C4B5FD;
+    text-align: center;
+    padding: 23px 10px;
+    line-height: 1.8;
+    border-top: 1px solid #8B5CF6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+
+    .sos-button {
+        width: 120px;
+        height: 120px;
+        font-size: 32px;
+    }
+
+    #contactList li {
+        font-size: 13px;
+    }
+}
