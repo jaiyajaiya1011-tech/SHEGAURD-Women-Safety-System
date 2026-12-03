@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHEGUARD | Women Safety System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🛡️ SHEGUARD</h1>
+        <p>Your Safety, Our Priority</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to SHEGUARD</h2>
+            <p>Your personal safety companion.</p>
+            <p>Stay Alert. Stay Safe. Stay Strong.</p>
+        </section>
+
+        <section class="card sos-card">
+            <h2>Emergency SOS</h2>
+            <p>Need immediate help? Press the SOS button.</p>
+
+            <button id="sosButton" class="sos-button">
+                SOS
+            </button>
+
+            <p id="sosStatus" role="status">
+                Your safety matters.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Emergency Contacts</h2>
+
+            <form id="contactForm">
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Enter contact name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="contactPhone"
+                    placeholder="Enter 10-digit mobile number"
+                    maxlength="13"
+                    required
+                >
+
+                <button type="submit">Add Contact</button>
+            </form>
+
+            <ul id="contactList"></ul>
+        </section>
+
+        <section class="card">
+            <h2>📍 Location Sharing</h2>
+
+            <p>Get your current location with permission.</p>
+
+            <button id="locationButton">
+                Get My Location
+            </button>
+
+            <p id="locationResult" role="status"></p>
+        </section>
+
+        <section class="card emergency-card">
+            <h2>Emergency Help</h2>
+            <p>Need emergency assistance in India?</p>
+
+            <a href="tel:112" class="call-button">
+                Call Emergency 112
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SHEGUARD | Women Safety System</p>
+        <p>Stay Safe. Stay Empowered. ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
